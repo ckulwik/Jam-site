@@ -1,9 +1,9 @@
 .footer-container {
-    display: flex;
+    display: absolute;
     flex-direction: row;
     justify-content: center;
     margin-top: 50px;
-    margin-bottom: 30px;
+    padding-bottom: 30px;
     width: 100vw;
 
     .socials {

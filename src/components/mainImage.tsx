@@ -1,9 +1,10 @@
+import "./mainImage.css";
+
 const mainImage = () => {
   // TODO replace with actual hero image
-  const heroImage = "https://www.placekittens.com/g/600/300"
 
-  return (<img src={heroImage} alt="Hero" />)
+  return (<img src="/heroLogo.png" alt="Hero" />)
 
 }
 
-export default mainImage
+export default mainImage;

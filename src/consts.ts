@@ -6,7 +6,7 @@ export enum SocialSites {
 }
 
 export enum Pages {
-    SHOP = "Shop",
+    // SHOP = "Shop",
     WHERE_WE_SELL = "Where we sell",
     WHATS_NEW = "What's new?",
     ABOUT = "About",
