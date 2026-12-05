@@ -8,6 +8,7 @@ const links = () => {
             <div className="links-container">
                 <LinkBubble title="Instagram" link="https://www.instagram.com/bugandbeejammco" />
                 <LinkBubble title="Website" link="/" />
+                <LinkBubble title="Jamm with us on Spotify! 🍓🎵" link="/jammwithus" />
             </div>
         </>
     )
