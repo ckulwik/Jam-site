@@ -33,19 +33,19 @@ const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (
                     {/* <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.SHOP)}>
                         Shop
                     </Button> */}
-                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHERE_WE_SELL)}>
+                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.WHERE_WE_SELL)}>
                         Where we sell
                     </Button>
-                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHATS_NEW)}>
+                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.WHATS_NEW)}>
                         What's new?
                     </Button>
-                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.ABOUT)}>
+                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.ABOUT)}>
                         About
                     </Button>
-                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.CONTACT_US)}>
+                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.CONTACT_US)}>
                         Contact Us
                     </Button>
-                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.RECIPES)}>
+                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.RECIPES)}>
                         Recipes
                     </Button>
                 </div>
