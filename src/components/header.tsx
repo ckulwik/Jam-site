@@ -8,7 +8,7 @@ import './header.css'
 // import CartDrawer from "./cartDrawer"
 // import type { CartItem } from "../types"
 
-const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (page: Pages) => void, numItemsInCart: number, /*cart: CartItem[]*/ }) => {
+const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (page: Pages) => void, /*numItemsInCart: number, cart: CartItem[]*/ }) => {
 
     // const [openCartDrawer, setOpenCartDrawer] = useState(false);
 
@@ -33,19 +33,19 @@ const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (
                     {/* <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.SHOP)}>
                         Shop
                     </Button> */}
-                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.WHERE_WE_SELL)}>
+                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHERE_WE_SELL)}>
                         Where we sell
                     </Button>
-                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.WHATS_NEW)}>
+                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHATS_NEW)}>
                         What's new?
                     </Button>
-                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.ABOUT)}>
+                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.ABOUT)}>
                         About
                     </Button>
-                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.CONTACT_US)}>
+                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.CONTACT_US)}>
                         Contact Us
                     </Button>
-                    <Button variant="text" color="black" size="large" onClick={() => setCurrentPage(Pages.RECIPES)}>
+                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.RECIPES)}>
                         Recipes
                     </Button>
                 </div>
