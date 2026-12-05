@@ -1,13 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+import { BrowserRouter, Route, Routes } from "react-router";
 import './index.css'
 import App from './App.tsx'
-<<<<<<< Updated upstream
-
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-=======
 import links from "./pages/links.tsx"
 import jammWithUs from "./pages/jammWithUs.tsx"
 
@@ -20,6 +15,5 @@ createRoot(document.getElementById('root')!).render(
         <Route path="jammwithus" element={jammWithUs()} />
       </Routes>
     </BrowserRouter>
->>>>>>> Stashed changes
   </StrictMode>,
 )
