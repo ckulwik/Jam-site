@@ -16,7 +16,7 @@ const App = () => {
   const [currentPage, setCurrentPage] = useState(Pages.WHERE_WE_SELL
   );
 
-  const [cart, setCart] = useState<CartItem[]>([]);
+  // const [cart, setCart] = useState<CartItem[]>([]);
 
   // const addToCart = (product: Product) => {
   //   if (cart.some((item) => item.product === product)) {
@@ -34,7 +34,7 @@ const App = () => {
 
   return (
     <>
-      <Header setCurrentPage={setCurrentPage} /*cart={cart}*/ numItemsInCart={cart.reduce((total, item) => total + item.quantity, 0)} />
+      <Header setCurrentPage={setCurrentPage} /*cart={cart} numItemsInCart={cart.reduce((total, item) => total + item.quantity, 0)} */ />
 
       <div className="app-body">
         <div>
