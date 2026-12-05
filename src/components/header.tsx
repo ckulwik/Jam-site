@@ -1,26 +1,27 @@
-import { ShoppingCart } from "@mui/icons-material"
-import { Button, IconButton, Badge, badgeClasses, styled } from "@mui/material"
+// import { ShoppingCart } from "@mui/icons-material"
+import {
+    Button, /*IconButton, Badge, badgeClasses, styled*/
+} from "@mui/material"
 import { Pages } from "../consts"
 
 import './header.css'
-import { useState } from "react"
-import CartDrawer from "./cartDrawer"
-import type { CartItem } from "../types"
+// import CartDrawer from "./cartDrawer"
+// import type { CartItem } from "../types"
 
-const Header = ({ setCurrentPage, numItemsInCart, cart }: { setCurrentPage: (page: Pages) => void, numItemsInCart: number, cart: CartItem[] }) => {
+const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (page: Pages) => void, numItemsInCart: number, /*cart: CartItem[]*/ }) => {
 
-    const [openCartDrawer, setOpenCartDrawer] = useState(false);
+    // const [openCartDrawer, setOpenCartDrawer] = useState(false);
 
-    const toggleDrawer = (newOpen: boolean) => () => {
-        setOpenCartDrawer(newOpen);
-    };
+    // const toggleDrawer = (newOpen: boolean) => () => {
+    //     setOpenCartDrawer(newOpen);
+    // };
 
-    const CartBadge = styled(Badge)`
-        & .${badgeClasses.badge} {
-            top: -12px;
-            right: -6px;
-        }
-    `;
+    // const CartBadge = styled(Badge)`
+    //     & .${badgeClasses.badge} {
+    //         top: -12px;
+    //         right: -6px;
+    //     }
+    // `;
     return (
         <div className="fixed-to-top">
             <header className="header-container">
@@ -29,9 +30,9 @@ const Header = ({ setCurrentPage, numItemsInCart, cart }: { setCurrentPage: (pag
                 </div>
 
                 <div className="buttons">
-                    <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.SHOP)}>
+                    {/* <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.SHOP)}>
                         Shop
-                    </Button>
+                    </Button> */}
                     <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHERE_WE_SELL)}>
                         Where we sell
                     </Button>
@@ -49,13 +50,13 @@ const Header = ({ setCurrentPage, numItemsInCart, cart }: { setCurrentPage: (pag
                     </Button>
                 </div>
 
-                <div className="cart">
+                {/* <div className="cart">
                     <IconButton aria-label="shopping-cart" size="large" onClick={toggleDrawer(true)}>
                         <ShoppingCart fontSize="large" />
                         <CartBadge badgeContent={numItemsInCart} color="primary" overlap="circular" />
                     </IconButton>
-                </div>
-                <CartDrawer open={openCartDrawer} onClose={toggleDrawer(false)} cart={cart} />
+                </div> */}
+                {/* <CartDrawer open={openCartDrawer} onClose={toggleDrawer(false)} cart={cart} /> */}
             </header>
         </div>
     )

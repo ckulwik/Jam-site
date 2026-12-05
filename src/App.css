@@ -1,5 +1,16 @@
 .main-image-container {
     display: flex;
     justify-content: center;
-    margin-top: 100px;
+    margin-top: 50px;
+}
+
+.app-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: green;
+    min-height: calc(100vh - 20px);
+    margin: -8px;
+    padding-bottom: 20px;
+    margin-top: 30px;
 }
