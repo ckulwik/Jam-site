@@ -8,9 +8,8 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    background: green;
-    min-height: calc(100vh - 50px);
-    margin: -8px;
+    background: var(--mui-palette-primary-main);
+    /* 64 is the height of the header */
+    min-height: calc(100vh - 64px);
     padding-bottom: 20px;
-    margin-top: 30px;
 }

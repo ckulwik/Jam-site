@@ -3,7 +3,8 @@ import './page.css'
 const whatsNewPage = () => {
     return (
         <div>
-            <h2 className="title">What's New</h2>
+            <h2 className="text">What's New</h2>
+            <p className="text">mmm, nothing is new yet :/</p>
         </div>
     )
 }

@@ -1,10 +1,19 @@
 # things to add 
 
-## essential
-- shopify integration
+
+## for initial site, in person sales
+- mobile breakpoints
+- fix background colors 
+- favicon 
+
+
+- custom cursor
+- custom scrollbar
+- custom font
+- Discord account and link it (any interesting website integrations? a discord channel where you can affect the color of the website by voting on something?)
+
+
+## for online selling
+- shopify (or square) integration
 - saving cart to local storage
-- console error: Each child in a list should have a unique "key" prop.
-
-
-## nice to have 
 - email reminders about things left in your cart

@@ -1,27 +1,10 @@
-// import { ShoppingCart } from "@mui/icons-material"
+import './desktopHeader.css'
 import {
     Button, /*IconButton, Badge, badgeClasses, styled*/
 } from "@mui/material"
 import { Pages } from "../consts"
 
-import './header.css'
-// import CartDrawer from "./cartDrawer"
-// import type { CartItem } from "../types"
-
-const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (page: Pages) => void, /*numItemsInCart: number, cart: CartItem[]*/ }) => {
-
-    // const [openCartDrawer, setOpenCartDrawer] = useState(false);
-
-    // const toggleDrawer = (newOpen: boolean) => () => {
-    //     setOpenCartDrawer(newOpen);
-    // };
-
-    // const CartBadge = styled(Badge)`
-    //     & .${badgeClasses.badge} {
-    //         top: -12px;
-    //         right: -6px;
-    //     }
-    // `;
+const DesktopHeader = ({ setCurrentPage }: { setCurrentPage: (page: Pages) => void }) => {
     return (
         <div className="fixed-to-top">
             <header className="header-container">
@@ -34,19 +17,19 @@ const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (
                         Shop
                     </Button> */}
                     <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHERE_WE_SELL)}>
-                        Where we sell
+                        {Pages.WHERE_WE_SELL}
                     </Button>
                     <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.WHATS_NEW)}>
-                        What's new?
+                        {Pages.WHATS_NEW}
                     </Button>
                     <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.ABOUT)}>
-                        About
+                        {Pages.ABOUT}
                     </Button>
                     <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.CONTACT_US)}>
-                        Contact Us
+                        {Pages.CONTACT_US}
                     </Button>
                     <Button variant="text" size="large" onClick={() => setCurrentPage(Pages.RECIPES)}>
-                        Recipes
+                        {Pages.RECIPES}
                     </Button>
                 </div>
 
@@ -62,4 +45,4 @@ const Header = ({ setCurrentPage, /*numItemsInCart cart*/ }: { setCurrentPage: (
     )
 }
 
-export default Header
+export default DesktopHeader;
